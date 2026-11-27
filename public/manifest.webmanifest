@@ -1,0 +1,15 @@
+{
+  "name": "Agendamento — Serviços & Horários",
+  "short_name": "Agenda",
+  "description": "Angular 19 + Tailwind 4 — agendamento de serviços, profissionais e horários",
+  "theme_color": "#465fff",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "scope": "/",
+  "start_url": "/",
+  "icons": [
+    { "src": "pwa-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "pwa-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "pwa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
